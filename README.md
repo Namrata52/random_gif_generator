@@ -21,6 +21,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+```
 
 Go to the project folder:
 cd random_gif_generator
@@ -35,7 +36,11 @@ REACT_APP_GIPHY_API_KEY=your_giphy_api_key_here
 Run the Project
 npm start
 
-Project Structure
+---
+
+**## Project Structure**
+
+```
 src/
 ├── components/
 │   ├── Random.jsx
@@ -46,7 +51,12 @@ src/
 ├── App.jsx
 ├── index.css
 └── index.js
+```
+
+---
+
+<img width="1280" height="592" alt="randomgif1" src="https://github.com/user-attachments/assets/0a016c7a-0f3b-4247-bf34-917f593298dd" />
+<img width="1280" height="587" alt="randomgif2" src="https://github.com/user-attachments/assets/9c0fe104-cf9a-4f88-b5f3-3c44b228baa1" />
 
 
-<img width="1280" height="592" alt="randomgif1" src="https://github.com/user-attachments/assets/aabd012d-6060-4bb5-93fd-056ec3124ad6" />
-<img width="1280" height="587" alt="randomgif2" src="https://github.com/user-attachments/assets/b1c99b30-42c6-44bd-8b58-c088e0c2cd04" />
+
