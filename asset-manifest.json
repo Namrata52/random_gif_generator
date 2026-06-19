@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/random_gif_generator/static/css/main.f8ed27db.css",
+    "main.js": "/random_gif_generator/static/js/main.1bbc122e.js",
+    "index.html": "/random_gif_generator/index.html",
+    "main.f8ed27db.css.map": "/random_gif_generator/static/css/main.f8ed27db.css.map",
+    "main.1bbc122e.js.map": "/random_gif_generator/static/js/main.1bbc122e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f8ed27db.css",
+    "static/js/main.1bbc122e.js"
+  ]
+}
